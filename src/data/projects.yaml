@@ -2624,7 +2624,7 @@ projects:
   title: Find My
   kind: integration
   category: security
-  icon: mdiRadar
+  icon: mdiMapMarkerRadius
   accent: '#34c759'
   tagline: "Your Apple devices from iCloud and your AirTags from the Find My network, with their position, battery and last seen time."
   summary: "An integration for Apple's Find My with two sources: an iCloud account for iPhone, iPad, Mac, Apple Watch and AirPods (and the family's devices), with Play sound, Display message and Lost Mode; and a Find My network account for AirTags and Find My accessories, imported all at once from the data exported from a Mac. Positions and batteries survive restarts and the hours Apple has nothing new, and an expired Apple session asks to sign in again on its own."
@@ -3137,7 +3137,7 @@ projects:
   title: Tapo Cameras
   kind: integration
   category: security
-  icon: mdiCctv
+  icon: mdiWebcam
   accent: '#4acbd6'
   tagline: TP-Link Tapo cameras, fully local, with detections that come back on their own after a reboot.
   summary: 'Live stream, privacy mode, pan and tilt with presets, detection settings, and motion, person, vehicle, pet… sensors created from the start. Built for the cameras'' quirks: one request at a time, events renewed before they expire, no login storms.'
@@ -3163,7 +3163,7 @@ projects:
   kind: integration
   withCard: true
   category: family
-  icon: mdiShieldAccount
+  icon: familyLinkLogo
   accent: '#34a853'
   tagline: "Google Family Link in Home Assistant: screen time, locks, bonuses and location, with an animated card."
   summary: "Each supervised child and each of their devices: screen time of the day and of the week, the time left, bedtime and school time, the top apps, the battery and the location. Add or revoke a time bonus, lock or unlock, ring a device or send an emergency. The Google session renews itself, cached data rides out Google's hiccups, and a notification asks for a new sign-in only when it is really needed."
@@ -3730,7 +3730,7 @@ projects:
   kind: integration
   withCard: true
   category: appliances
-  icon: mdiRobotVacuum
+  icon: mdiFloorPlan
   accent: '#2f6ed6'
   tagline: "A clean, live map of your Roborock or iRobot Roomba vacuum: named rooms, walls, zones and the robot on its path, in 2D or 3D."
   summary: "Turns the pixelated map of the official Roborock integration into a vector floor plan: each room traced with its name and an icon, walls and doors, the dock, no-go zones, and the robot travelling its path almost live while it cleans. A 3D view and a full screen button come with it; the card is bundled with the integration, and Vacuum Card draws it in its map section on its own."
@@ -4023,7 +4023,7 @@ projects:
   title: HP Printer
   kind: integration
   category: appliances
-  icon: mdiPrinterWireless
+  icon: mdiPrinter
   accent: '#0096d6'
   tagline: HP printers fully local, with sensors that keep their values while the printer sleeps, and scanning to PDF.
   summary: 'Status, ink or toner levels, pages remaining and page counters from the printer''s built-in web server, and scanning to PDF, JPEG or PNG from the glass or the feeder, multi-page PDFs included. Built to replace the core HP Printer integration where it is fragile: no unavailable entities when the printer is off, nothing written when nothing changes.'
@@ -4833,7 +4833,7 @@ projects:
   kind: integration
   withCard: true
   category: servers
-  icon: mdiServerNetwork
+  icon: mdiWeb
   accent: '#5b6cf0'
   tagline: 'Integration and cards for your reverse proxy: Zoraxy, Traefik or Nginx Proxy Manager.'
   summary: 'Proxy status, proxy rules with their upstream health, redirects and, where the proxy''s API allows it, controls, TLS certificates with ACME renewal and rules you can switch on and off from the dashboard, with a card and a mini card shipped in the integration. Formerly ha-zoraxy.'
@@ -4907,7 +4907,7 @@ projects:
   kind: integration
   withCard: true
   category: servers
-  icon: mdiServer
+  icon: proxmoxLogo
   accent: '#e57000'
   tagline: A Proxmox sidebar panel and cards for the nodes, virtual machines, containers, storage and backups of Proxmox VE.
   summary: 'An admin panel over the built-in Proxmox VE integration, with the Proxmox logo in the sidebar: your nodes with their rings and 24-hour curves, every virtual machine and LXC container with the action that fits, storage gauges and backups, and cards for your dashboards: a node card, a machine card and their mini cards. It reads the integration''s entities and presses its buttons, with nothing more to configure.'
@@ -5503,7 +5503,7 @@ projects:
   title: Renault Picture
   kind: integration
   category: car
-  icon: mdiCarInfo
+  icon: renaultLogo
   accent: '#e1b000'
   tagline: The official MyRenault picture of each vehicle, as a sensor.
   summary: 'Reads the picture URL already loaded by the core Renault integration and publishes it as a sensor: no credentials, no extra API call. Used by the Vehicle Card.'
@@ -5524,7 +5524,7 @@ projects:
   title: Orange Internet On the move
   kind: integration
   category: car
-  icon: mdiCarWireless
+  icon: mdiCarConnected
   accent: '#ff7900'
   tagline: The in-car data plan of Renault vehicles, from the Orange Internet On the move portal.
   summary: 'Data left, data used, plan size and dates for every car of the account. A maintained rewrite of rexave''s integration and a drop-in replacement for it: same domain, devices and entity IDs, so history and dashboards are kept.'
@@ -5547,7 +5547,7 @@ projects:
   kind: integration
   withCard: true
   category: car
-  icon: mdiGaugeLow
+  icon: mdiGauge
   accent: '#26a69a'
   tagline: A fuel and energy logbook built from your car's own sensors.
   summary: Consumption per trip, per month and on average, refuels and charges detected on their own, and what driving costs per kilometre. When a vehicle is added, its past trips are rebuilt from what Home Assistant already recorded. Fuel, electric and plug-in hybrid cars, with a card bundled with the integration.
@@ -6408,7 +6408,7 @@ projects:
   title: Pronote Card
   kind: card
   category: family
-  icon: mdiSchool
+  icon: mdiBookEducation
   accent: '#2e7d32'
   tagline: "Timetable, homework, grades and school life of your children from Pronote, in cards and an optional sidebar panel."
   summary: "Cards for the school life of your children from Pronote, the software used by French schools: today's and the next school day's timetable, homework done or to do, grades and averages, absences and menus. One tab per student, found on their own."
@@ -6787,7 +6787,7 @@ projects:
   kind: integration
   withCard: true
   category: maintenance
-  icon: mdiHomeAnalytics
+  icon: mdiHeartPulse
   accent: '#03a9f4'
   tagline: 'The care of your Home Assistant in one admin panel: resources, updates, backups, logs, security, devices and Git.'
   summary: 'One integration and one sidebar panel for everything that keeps Home Assistant healthy: System Monitor resources, Home Assistant''s own containers, the database, security, logs, every update, backups, the integration sentinel, silent devices, batteries, Git versioning, failed automations and cleanup. Each feature is a module you turn on or off, in five groups, with a Status tab that sums them up.'
@@ -8401,7 +8401,7 @@ projects:
   kind: integration
   withCard: true
   category: family
-  icon: mdiBookEducationOutline
+  icon: mdiNotebookEdit
   accent: '#3949ab'
   tagline: The ONE school workspace in Home Assistant, liaison book, homework, messages and news, with a card and a panel.
   summary: An integration for ONE, the digital workspace of French primary schools built on Edifice, exposing the unread messages, words to sign, homework to do, news and blog as sensors, a school calendar and a to-do list per homework notebook. A Lovelace card and a sidebar panel ship with it; it is an unofficial community project.
@@ -8503,7 +8503,7 @@ projects:
   kind: integration
   withCard: true
   category: family
-  icon: mdiBookOpenVariant
+  icon: mdiBagPersonal
   accent: '#f28c1e'
   tagline: The Educartable family portal in Home Assistant, homework, liaison book, class life, surveys, parent meetings and the livret, with a card and a panel.
   summary: An integration for Educartable, the EDUMOOV family portal of many French primary schools. It signs in with the family account and exposes a homework sensor per child, the liaison book messages still to sign, the recent news, events and parent meetings the class life (cahier de vie), the portal's notifications, the appointments booked ahead and the school reports of the livret, with a homework calendar, a school events calendar and a to-do list per child. Replies to the teacher, new messages, surveys, appointments and signatures are done from Home Assistant. A Lovelace card and a sidebar panel ship with it; it is an unofficial community project.
@@ -8853,7 +8853,7 @@ projects:
   kind: integration
   withCard: true
   category: home
-  icon: mdiHomeLightningBolt
+  icon: mdiHomeAutomation
   accent: '#4f46e5'
   tagline: "The reflexes of your home as rules: plugs, alert lights, the vacuum's lights, appliances, chimes and leaks, with a panel and cards."
   summary: "Replaces the automations of every small reflex of the home: plugs kept on or turned off after a while, lights flashing while a sensor is triggered, lights following the robot vacuum from room to room, appliances powered back on when cut mid-programme, chimes, end-of-cycle reminders, leak guard, lights on presence and lock guard. Each one is a rule that keeps its state across restarts, shares global conditions and logs what it does, set up in a sidebar panel or in house_rules.yaml, both ways."
@@ -8963,7 +8963,7 @@ projects:
   kind: integration
   withCard: true
   category: home
-  icon: mdiBellBadge
+  icon: mdiBellRing
   accent: '#2563eb'
   tagline: "One hub in front of all your notifications: who gets it, on which phone, and when."
   summary: "Your automations call one action with a priority, and the hub decides who gets the notification, on which phone and when: quiet hours, duplicates dropped, low-priority messages grouped in a digest, critical ones escalated until someone acknowledges them. Every notification is filed under its source, with rules per integration. A sidebar panel shows the journal and sets the rules; a card shows what happened today."
@@ -11846,7 +11846,7 @@ projects:
   kind: integration
   withCard: false
   category: car
-  icon: mdiCarMultiple
+  icon: mdiCar
   accent: '#2f6fde'
   tagline: "Every car of the household in one sidebar panel, whatever the brand."
   summary: "A Vehicles panel in the sidebar for your connected cars: range, lock and location of each car at a glance, the week's trips, consumption, the cheapest fuel nearby, maintenance and lease tracking, one tab each. Pick your cars once and the panel finds their entities by itself, for 18 car integrations."
@@ -11905,7 +11905,7 @@ projects:
   kind: integration
   withCard: false
   category: servers
-  icon: mdiServerNetwork
+  icon: mdiServer
   accent: '#0e9aa7'
   tagline: "Your homelab on one page: Proxmox, Docker, NAS, UPS, services, backups and certificates."
   summary: "A Homelab panel in the sidebar, for administrators: your Proxmox VE hosts and machines, the Docker containers, several NAS side by side, the UPS, the Uptime Kuma monitors, the reverse proxy, the backups and the certificates, read from the integrations you already have, with a machine's or a container's start, restart and stop one click away."
@@ -12045,7 +12045,7 @@ projects:
   kind: integration
   withCard: true
   category: everyday
-  icon: mdiAccountGroup
+  icon: mdiAccountMultiplePlus
   accent: '#c2185b'
   tagline: "The followers of your YouTube, Instagram and TikTok accounts, with a card for their total, their change and your goals."
   summary: "Follows the followers of your YouTube channels, Instagram and TikTok accounts as sensors with long-term statistics, and ships cards with the total and its change over 24 hours, 7 or 30 days, one tile per account with its goal and curve, under an animated creator corner."
@@ -12167,7 +12167,7 @@ projects:
   kind: integration
   withCard: false
   category: servers
-  icon: mdiTelevisionPlay
+  icon: mdiMovieOpenPlay
   accent: '#ae3ec9'
   tagline: "A sidebar panel for the whole media server: browse, search and request from Seerr, see what plays, comes up and downloads."
   summary: "An integration with a Media sidebar panel open to the whole household. Browse what is new and trending with real posters, search, open a title's page and request it from Seerr in one click; see what plays on Jellyfin, Plex or Emby, what Sonarr, Radarr and Lidarr bring next, what downloads and the server's health. Each user requests as themselves, with an age limit if you like."
